@@ -1,0 +1,22 @@
+[project]
+name = "langgraph-practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "grandalf>=0.8",
+    "langchain>=1.2.15",
+    "langchain-openai>=1.1.14",
+    "langgraph>=1.1.8",
+    "langgraph-checkpoint-sqlite>=3.0.3",
+    "langgraph-supervisor>=0.0.31",
+    "loguru>=0.7.3",
+    "requests>=2.33.1",
+]
+# uv包管理器配置
+[[tool.uv.index]]
+# 使用清华大学PyPI镜像源以提高下载速度
+url = "https://pypi.tuna.tsinghua.edu.cn/simple/"
+# 设置为默认索引
+default = true
